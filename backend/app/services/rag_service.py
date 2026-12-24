@@ -15,7 +15,7 @@ from datetime import datetime
 genai.configure(api_key=GEMINI_API_KEY)
 
 model = SentenceTransformer("all-MiniLM-L6-v2")
-gemini = genai.GenerativeModel("gemini-2.5-flash")
+gemini = genai.GenerativeModel("gemini-3.5-flash-lite")
 
 
 def fetch_repo_files(owner, repo):
@@ -214,7 +214,7 @@ Answer clearly.
 # genai.configure(api_key=GEMINI_API_KEY)
 
 # model = SentenceTransformer("all-MiniLM-L6-v2")
-# gemini = genai.GenerativeModel("gemini-2.5-flash")
+# gemini = genai.GenerativeModel("gemini-3.5-flash-lite")
 
 
 # def fetch_repo_files(owner, repo):
